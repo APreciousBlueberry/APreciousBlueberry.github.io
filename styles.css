@@ -143,6 +143,7 @@ main {
 #movie-dialog[open] {
   display: flex;
   flex-direction: column;
+  padding: 1em;
 }
 .movie-dialog__close {
   left: -6px;
